@@ -1,0 +1,78 @@
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 4rem;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.app-header {
+  text-align: left;
+}
+
+.app-header h1 {
+  margin: 0.35rem 0 0.65rem;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+.app-header p {
+  margin: 0;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+.eyebrow {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: #9ca3af;
+}
+
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.event-card {
+  background: #0f172a;
+  color: #fff;
+  padding: 1.75rem;
+  border-radius: 18px;
+  cursor: pointer;
+  transition: transform 200ms ease, box-shadow 200ms ease;
+  outline: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-height: 220px;
+}
+
+.event-card:focus-visible,
+.event-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 35px rgba(15, 23, 42, 0.35);
+}
+
+.event-category {
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #7dd3fc;
+}
+
+.event-meta,
+.event-speaker {
+  color: #cbd5f5;
+  margin: 0;
+}
+
+.event-location {
+  margin: 0;
+  font-weight: 600;
+}
